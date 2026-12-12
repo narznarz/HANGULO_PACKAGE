@@ -1,0 +1,27 @@
+{
+  "ko": {
+    "name": "NARZ 쓰레드",
+    "url": "https://www.threads.com/@narz.cg",
+    "desc": "쓰레드 페이지 입니다."
+  },
+  "en": {
+    "name": "NARZ Threads",
+    "url": "https://www.threads.com/@narz.cg",
+    "desc": "this is NARZ's threads"
+  },
+  "promo": {
+    "ko": {
+      "name": "",
+      "url": "",
+      "desc": ""
+    },
+    "en": {
+      "name": "",
+      "url": "",
+      "desc": ""
+    },
+    "start": null,
+    "end": null
+  },
+  "_guide": "기간제 홍보 사용법 | 날짜는 따옴표로 감싸고 한국 시간 그대로 적으세요. 예: 2026-09-17 17:10 (일시는 YYYY-MM-DD HH:mm). 날짜만 적으면(2026-10-01) 그날 0시 기준. start(시작)·end(종료) 중 최소 하나 필요. 기간 안에만 홍보 표시, 지나면 위 평상시 내용으로 복귀. 안 쓰면 start/end를 null로."
+}
